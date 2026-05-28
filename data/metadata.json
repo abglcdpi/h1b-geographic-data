@@ -1,0 +1,13 @@
+{
+  "last_processed": "2026-05-27T14:47:12.408467",
+  "supported_periods": [
+    "quarter",
+    "year"
+  ],
+  "visa_classes": {
+    "H-1B": "Specialty occupations (most common H-1B category)",
+    "H-1B1": "Chile and Singapore free trade agreement professionals",
+    "E-3": "Australian nationals in specialty occupations"
+  },
+  "notes": "Worker positions used. Flags shown side-by-side. See README for full methodology."
+}
